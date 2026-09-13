@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Common.IntegrationEvents;
 using Common.IntegrationEvents.Payments;
+using Entitlements.Domain;
 using Entitlements.Domain.Entities;
 using Entitlements.Infrastructure.DbContexts;
 using FluentAssertions;
