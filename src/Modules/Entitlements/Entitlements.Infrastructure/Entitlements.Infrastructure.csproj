@@ -18,8 +18,8 @@
     </PackageReference>
     <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.1" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0" />
-    <PackageReference Include="SharedKernel.EntityFrameworkCore" Version="0.0.0-alpha.0.3" />
-    <PackageReference Include="SharedKernel.Messaging.Abstractions" Version="0.0.0-alpha.0.3" />
+    <PackageReference Include="SharedKernel.EntityFrameworkCore" Version="2.0.0" />
+    <PackageReference Include="SharedKernel.Messaging.Abstractions" Version="2.0.0" />
   </ItemGroup>
 
   <ItemGroup>
