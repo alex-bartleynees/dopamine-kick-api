@@ -5,7 +5,7 @@ namespace: "dopamine-kick"
 image:
   repository: creativefree/dopamine-kick-api
   pullPolicy: IfNotPresent
-  tag: 92226d8
+  tag: af06a01
 
 imagePullSecrets: []
 nameOverride: ""
